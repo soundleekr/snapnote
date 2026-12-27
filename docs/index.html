@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SnapNote — 화면 속 글자를 끌어서 복사</title>
+<meta name="description" content="Win+Shift+T 로 화면 글자를 복사하는 윈도우 무료 도구">
+<link rel="icon" href="img/icon.png">
+<style>
+  :root{--ink:#1f2937;--sub:#5b6472;--line:#dfe5ef;--accent:#2563eb}
+  body{margin:0;background:#f6f8fc;color:var(--ink);font-family:"Pretendard","Malgun Gothic",system-ui,sans-serif;line-height:1.7}
+  main{max-width:960px;margin:0 auto;padding:24px 18px 64px}
+  img{max-width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--line)}
+  h1{font-size:2.2rem;margin:28px 0 4px} h2{font-size:1.35rem;margin:40px 0 12px}
+  .btn{display:inline-block;margin:16px 0 6px;padding:14px 26px;background:var(--accent);color:#fff;border-radius:999px;text-decoration:none;font-weight:700}
+  .btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+  small{color:var(--sub)} li{margin:4px 0}
+</style>
+</head>
+<body>
+<main>
+  <img src="img/hero.png" alt="SnapNote 예시 그림: 글자 영역을 끌어 복사하는 모습" width="1280" height="640">
+  <h1>SnapNote</h1>
+  <p>화면 속 글자를 마우스로 끌어 바로 복사합니다. 윈도우 10·11(64비트)에서 무료로 쓸 수 있습니다.</p>
+  <a class="btn" href="../../releases/latest/download/SnapNote.exe">내려받기 (SnapNote.exe)</a>
+  <p><small>서명하지 않은 프로그램이라 'Windows의 PC 보호' 창이 뜨면 [추가 정보] → [실행]을 누릅니다. 처음 실행하면 내 계정 폴더에 설치됩니다(관리자 권한 불필요).</small></p>
+  <h2>세 단계면 끝</h2>
+  <img src="img/steps.png" alt="단축키를 누르고, 글자를 끌고, 붙여 넣는 세 단계 예시 그림" width="1280" height="460">
+  <h2>기능</h2>
+  <img src="img/features.png" alt="글자 추출, 이미지 저장, 화면 고정, 화면 확대, 화면 판서, 색상 코드" width="1280" height="500">
+  <h2>알아 두세요</h2>
+  <ul>
+    <li>글자 인식은 윈도우 기본 OCR 을 씁니다. 작은 글씨는 틀릴 수 있습니다. 한국어가 안 되면 트레이 메뉴에서 언어팩을 점검하세요.</li>
+    <li>단축키를 알아채기 위해 키보드를 살피지만 입력 내용을 저장하거나 보내지 않습니다. 인터넷에 접속하지 않습니다.</li>
+    <li>관리되는 컴퓨터에서는 사용 규정을 먼저 확인하세요.</li>
+  </ul>
+  <h2>지우기</h2>
+  <ol>
+    <li>트레이 아이콘에서 자동 실행을 끄고 [종료]를 누릅니다.</li>
+    <li><code>%LOCALAPPDATA%\Programs\SnapNote</code> 와 <code>%APPDATA%\SnapNote</code> 폴더를 지웁니다.</li>
+    <li>시작 메뉴의 SnapNote 바로가기를 지웁니다.</li>
+  </ol>
+</main>
+</body>
+</html>
